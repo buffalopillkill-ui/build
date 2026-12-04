@@ -106,7 +106,7 @@ void ChessSynthAudioProcessorEditor::paint(juce::Graphics& g)
         }
     }
 
-    static const juce_wchar glyph[7] = { 0, 0x265F, 0x265E, 0x265D, 0x265C, 0x265B, 0x265A };
+    static const juce::juce_wchar glyph[7] = { 0, 0x265F, 0x265E, 0x265D, 0x265C, 0x265B, 0x265A };
     g.setFont(juce::Font(juce::FontOptions("Segoe UI Symbol", (float) cell * 0.78f, juce::Font::plain)));
 
     for (int sq = 0; sq < 64; ++sq)
